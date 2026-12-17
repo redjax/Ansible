@@ -12,6 +12,12 @@
                 "python"
             ],
             "allowedVersions": "3.13.x"
+        },
+        {
+            "matchManagers": [
+                "ansible-galaxy"
+            ],
+            "groupName": "Ansible Galaxy dependencies"
         }
     ]
 }

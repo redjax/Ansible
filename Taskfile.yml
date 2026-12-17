@@ -74,6 +74,16 @@ tasks:
     cmds:
       - task: mkdocs:publish
 
+  renovate:validate:
+    desc: Validate Renovate configuration
+    cmds:
+      - cmd: ./scripts/renovate/validate.sh
+
+  renovate:extract:
+    desc: Extract Renovate dependencies (Docker dry run)
+    cmds:
+      - cmd: ./scripts/renovate/extract.sh
+
   init:role:
     desc: "Initialize a new Ansible role. Usage: task ansible:init:role -- role-name (or subdir_name/role-name)"
     cmds:
