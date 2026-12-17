@@ -3,6 +3,7 @@
 .ssh/*
 .vault/*
 *.private.yml
+security-reports/*
 
 ## Environments
 env_files/
