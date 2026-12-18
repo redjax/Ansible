@@ -20,6 +20,11 @@ collections:
   # ## https://galaxy.ansible.com/ui/repo/published/cielito/proxmox/
   # version: 2.1.1
 
+  ## Collection of CVE detection & remediation roles
+  - name: https://github.com/brett6320/cve-fix.git
+    type: git
+    version: main
+
   - name: my.homelab
     type: dir
     source: ansible_collections/my/homelab
