@@ -64,7 +64,7 @@ paginate==0.5.7
     # via mkdocs-material
 pathspec==1.1.1
     # via mkdocs
-platformdirs==4.15.0
+platformdirs==4.15.1
     # via mkdocs-get-deps
 pygments==2.21.0
     # via mkdocs-material
@@ -74,7 +74,7 @@ pymdown-extensions==13.1.2
     #   mkdocs-material
 python-dateutil==4.0.0
     # via ghp-import
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   mkdocs
     #   mkdocs-get-deps
