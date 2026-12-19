@@ -71,10 +71,12 @@
   ansible.builtin.yum_repository:
     name: netbird
     description: NetBird repository
-    baseurl: "https://pkgs.netbird.io/rpm/"
+    baseurl: "{{ netbird_repo_url }}"
     enabled: true
     gpgcheck: true
+    repo_gpgcheck: true
     gpgkey: "{{ netbird_repo_key_url }}"
+    state: present
   when: ansible_facts['os_family'] in ["RedHat", "Suse"]
 
 - name: Install NetBird package
